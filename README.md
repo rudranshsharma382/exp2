@@ -1,4 +1,68 @@
-# → Used to write a comment in Python (not executed).
+Start the program.
+
+Create a list with some elements.
+
+Add a new element to the list using the append() method.
+
+Display the updated list.
+
+Create a list that allows duplicate values and print it.
+
+Create a list containing different data types and display:
+
+The list elements
+
+The length of the list using len()
+
+Access list elements using:
+
+Positive index
+
+Negative index
+
+Insert a new element at a specific position using insert().
+
+Update an element in the list by assigning a new value to a specific index.
+
+Combine two lists using:
+
++ operator
+
+extend() method
+
+Perform list slicing to display:
+
+A specific range of elements
+
+Elements from a given index to the end
+
+Elements from the beginning to a given index
+
+Create a list of student names and perform operations:
+
+Display first and last element
+
+Add a new student
+
+Remove a student
+
+Sort the list
+
+Create a list of marks and:
+
+Find the maximum marks
+
+Find the minimum marks
+
+Calculate the average
+
+Sort the marks list
+
+Display all outputs.
+
+Stop the program.
+
+# → Used to write a comment in Python 
 
 listfruits = [...] → Creates a list to store multiple items in one variable.
 
