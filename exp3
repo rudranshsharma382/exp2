@@ -1,0 +1,360 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyPSIZgXR/AlSv/3LR16DVhb",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/rudranshsharma382/exp2/blob/main/exp3\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "D68YjhEeI_MK",
+        "outputId": "a73c6d2d-1a2d-4ee3-adc8-07c7bc0367a1"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "(2, 2.5, True, 'anurag')\n"
+          ]
+        }
+      ],
+      "source": [
+        "#Experiment: 3\n",
+        "#Name: Rudransh Sharma\n",
+        "#PRN: 25070123096\n",
+        "#Aim: Study of tuple in python\n",
+        "\n",
+        "tpl1=(2,2.5,True,\"anurag\")\n",
+        "print(tpl1)\n"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "tpl2=(\"apple\",\"orange\",\"banana\",\"cherry\")\n",
+        "print(tpl2[1])\n",
+        "print(tpl2[-3])\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "sqmewLEOLtws",
+        "outputId": "1e3b3c36-d04e-4127-dc51-91c157675b59"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "orange\n",
+            "orange\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "tpl3=(10,)*5\n",
+        "print(tpl3)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "XxxexxjdN4w5",
+        "outputId": "6b17a374-e5ab-4c6c-fb32-d88a4713d1ad"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "(10, 10, 10, 10, 10)\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "list=[\"symbiosis\",]*5\n",
+        "print(list)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "y6nAYG8pQGCP",
+        "outputId": "8b4ebf6b-ec91-4314-dac1-60c5e0bbfec1"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "['symbiosis', 'symbiosis', 'symbiosis', 'symbiosis', 'symbiosis']\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "tpl5=(1,2,3)\n",
+        "tpl6=(4,5)\n",
+        "tpl7=tpl5+tpl6\n",
+        "print(tpl7)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "ODk_tDRtRC8Y",
+        "outputId": "43068bf0-54dc-474d-ce78-d2a3a461f062"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "(1, 2, 3, 4, 5)\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "tpl8=(\"apple\",\"banana\",\"orange\")\n",
+        "tpl9=(\"mango\",)\n",
+        "tpl9 += tpl8\n",
+        "print(tpl9)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "QYzWTvv_Sw3o",
+        "outputId": "d8cb71b5-b83f-4879-d202-c575d0d348d0"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "('mango', 'apple', 'banana', 'orange')\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "tpl8=(\"apple\",\"banana\",\"orange\")\n",
+        "print(\"before:\",id(tpl8))\n",
+        "tpl9=(\"mango\",)\n",
+        "tpl9 += tpl8\n",
+        "print(tpl8)\n",
+        "print(\"after:\",id(tpl9))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "hLh0WZ2AT72N",
+        "outputId": "c9a38913-c28d-476e-c69a-9022f69b7563"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "before: 132279400287872\n",
+            "('apple', 'banana', 'orange')\n",
+            "after: 132279406374688\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#list instead oftupple\n",
+        "list1=[\"apple\",\"banana\",\"orange\"]\n",
+        "print(\"before:\",id(tpl8))\n",
+        "tpl9=[\"mango\",]\n",
+        "tpl9 += tpl8\n",
+        "print(tpl8)\n",
+        "print(\"after:\",id(tpl9))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "5sEX3KZwWLcn",
+        "outputId": "c1e5dba5-dbb0-4faa-be0c-1901c5792ef9"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "before: 132279400287872\n",
+            "('apple', 'banana', 'orange')\n",
+            "after: 132279408793792\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "marks=(80,83,90,95,70,76,60,33)\n",
+        "print(max(marks))\n",
+        "print(min(marks))\n",
+        "avg=sum(marks)/len(marks)\n",
+        "print(avg)\n",
+        "print(sorted(marks))\n",
+        "print(marks)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "bwt00qppXeQQ",
+        "outputId": "e7081217-5cf4-479e-a3eb-f3df2bd602c9"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "95\n",
+            "33\n",
+            "73.375\n",
+            "[33, 60, 70, 76, 80, 83, 90, 95]\n",
+            "(80, 83, 90, 95, 70, 76, 60, 33)\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "tpl=(\"python\",75,\"A\")\n",
+        "print(\"Subject:\", tpl[0])\n",
+        "print(\"Marks:\", tpl[1])\n",
+        "print(\"Grade:\", tpl[2])\n",
+        "\n",
+        "\n",
+        "if tpl[1] >= 75:\n",
+        "    print(\"Distinction\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "u0cFlxHzZhSn",
+        "outputId": "db666a43-4a81-4bb0-fe57-0aed385c3b40"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Subject: python\n",
+            "Marks: 75\n",
+            "Grade: A\n",
+            "Distinction\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# Store attendance record in a tuple (P = Present, A = Absent)\n",
+        "attendance = ('P', 'A', 'P', 'P', 'A','P')\n",
+        "\n",
+        "\n",
+        "present_days = attendance.count('P')\n",
+        "absent_days = attendance.count('A')\n",
+        "\n",
+        "\n",
+        "print(\"Total Present Days:\", present_days)\n",
+        "print(\"Total Absent Days:\", absent_days)\n",
+        "\n",
+        "\n",
+        "if 'A' in attendance:\n",
+        "    print(\"Employee was absent at least once during the week.\")\n",
+        "\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "GqjBqybqcgEW",
+        "outputId": "33a3df76-472c-41a7-b293-161ba27527b5"
+      },
+      "execution_count": 1,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Total Present Days: 4\n",
+            "Total Absent Days: 2\n",
+            "Employee was absent at least once during the week.\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "id": "WHkt9M2yTRvp"
+      },
+      "execution_count": null,
+      "outputs": []
+    }
+  ]
+}
