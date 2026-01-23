@@ -1,0 +1,203 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyNnpXa1APHrQj2tdbvDtjoH",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/rudranshsharma382/exp2/blob/main/exp%201\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#exp:1\n",
+        "#Rudransh sharma\n",
+        "#25070123096\n",
+        "x,y,z=\"orange\", \"apple\", \"banana\"\n",
+        "print(x)"
+      ],
+      "metadata": {
+        "id": "pjHosQ80VpK-"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "x,y,z,w = \"orange\", \"apple\", \"banana\", \"mango\"\n",
+        "print (x)\n",
+        "print (y)\n",
+        "print(z)\n",
+        "print(w)\n"
+      ],
+      "metadata": {
+        "id": "5D3uAX04V3kO"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "#how to fnd data types\n",
+        "x=2\n",
+        "y=2.5\n",
+        "z=\"rudransh\"\n",
+        "W=True\n",
+        "print (type (x))\n",
+        "print(type(x))\n",
+        "print (type(z) )\n",
+        "print(type(w))"
+      ],
+      "metadata": {
+        "id": "Rdz5zbHzV6aO"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "\n",
+        "x=10\n",
+        "y=5\n",
+        "add=x+y\n",
+        "sub=x-y\n",
+        "mul=x*y\n",
+        "div=x/y\n",
+        "exp=x**y\n",
+        "print (add)\n",
+        "print (sub)\n",
+        "print (mul)\n",
+        "print(div)\n",
+        "print (exp)"
+      ],
+      "metadata": {
+        "id": "moI2BP-5WA0l"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "\n",
+        "x,y=10,5\n",
+        "print(\"add =\",x+y)\n",
+        "print(\"sub =\",x-y)\n",
+        "print(\"mul =\",x*y)\n",
+        "print(\"div =\", x/y)\n",
+        "print(\"exp =\", x**y)"
+      ],
+      "metadata": {
+        "id": "qd7guvHEWC7u"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "\n",
+        "#generalise input\n",
+        "x=int (input(\"enter the value of x=\"))\n",
+        "y=int (input (\"enter the value of y=\"))\n",
+        "print (\"add =\", x+y)\n",
+        "print (\"sub =\", x-y)\n",
+        "print (\"mul =\", x*y)\n",
+        "print (\"div =\", x/y)\n",
+        "print (\"exp =\", x**y)\n",
+        ""
+      ],
+      "metadata": {
+        "id": "dn52P1J5WGS1"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "r=int (input (\"enter the value of radius:\"))\n",
+        "area=3.14*r**2\n",
+        "print (area)"
+      ],
+      "metadata": {
+        "id": "g-BgzJ2rWJ9O"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "r=float (input(\"enter the radius: \"))\n",
+        "import math\n",
+        "area= (math.pi)*r**2\n",
+        "print (area)"
+      ],
+      "metadata": {
+        "id": "F2g7y1vjWMk-"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "\n",
+        "import math\n",
+        "print (math. log10(10))"
+      ],
+      "metadata": {
+        "id": "BnyZf44XWPel"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "#find greater number\n",
+        "a=int(input(\"enter the value of a:\"))\n",
+        "b=int (input (\"enter the value of b:\"))\n",
+        "if a>b:\n",
+        "    print(\"a is greater\")\n",
+        "else:\n",
+        "    print(\"b is greater\")"
+      ],
+      "metadata": {
+        "id": "D2LiHfKjWSJe"
+      },
+      "execution_count": null,
+      "outputs": []
+    }
+  ]
+}
