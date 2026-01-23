@@ -1,99 +1,55 @@
-Start the program.
+Aim
+To study the basics of Python programming by performing variable assignment, data type identification, arithmetic operations, user input handling, mathematical functions, and conditional statements.
 
-Create a list with some elements.
+⸻
 
-Add a new element to the list using the append() method.
+Apparatus
+1.	Computer or Laptop
+2.	Python Interpreter (Python 3.x)
+3.	Any Python IDE (IDLE, PyCharm, VS Code, Jupyter Notebook)
+4.	Basic knowledge of programming concepts
+⸻
 
-Display the updated list.
+Theory
+Python is a high-level, interpreted, and user-friendly programming language. It supports multiple programming paradigms such as procedural, object-oriented, and functional programming. In this experiment, basic Python concepts are explored including: • Variable assignment and multiple assignment • Built-in data types (int, float, str, bool) • Arithmetic operators (+, -, *, /, **) • User input using input() • Mathematical operations using the math module • Decision making using if-else statements
 
-Create a list that allows duplicate values and print it.
+These concepts form the foundation for learning advanced programming techniques.
 
-Create a list containing different data types and display:
+⸻
 
-The list elements
+Algorithms
+Algorithm 1: Arithmetic Operations Using User Input
+1.	Start
+2.	Read two integer values x and y from the user
+3.	Calculate addition, subtraction, multiplication, division, and exponentiation
+4.	Display the results
+5.	Stop
+⸻
 
-The length of the list using len()
+Algorithm 2: Area of a Circle
+1.	Start
+2.	Read the radius value from the user
+3.	Import the math module
+4.	Calculate area using the formula:
+\text{Area} = \pi \times r^2 5. Display the calculated area 6. Stop
 
-Access list elements using:
+⸻
 
-Positive index
+Algorithm 3: Find the Greater of Two Numbers
+1.	Start
+2.	Read two integers a and b from the user
+3.	Compare a and b using if-else
+4.	Print which number is greater
+5.	Stop
+⸻
 
-Negative index
+Applications
+1.	Used for basic mathematical calculations
+2.	Helpful in learning programming logic and syntax
+3.	Used in scientific and engineering computations
+4.	Forms the base for data analysis, machine learning, and automation
+5.	Useful in decision-making programs
+⸻
 
-Insert a new element at a specific position using insert().
-
-Update an element in the list by assigning a new value to a specific index.
-
-Combine two lists using:
-
-+ operator
-
-extend() method
-
-Perform list slicing to display:
-
-A specific range of elements
-
-Elements from a given index to the end
-
-Elements from the beginning to a given index
-
-Create a list of student names and perform operations:
-
-Display first and last element
-
-Add a new student
-
-Remove a student
-
-Sort the list
-
-Create a list of marks and:
-
-Find the maximum marks
-
-Find the minimum marks
-
-Calculate the average
-
-Sort the marks list
-
-Display all outputs.
-
-Stop the program.
-
-# → Used to write a comment in Python 
-
-listfruits = [...] → Creates a list to store multiple items in one variable.
-
-append(item) → Adds an element to the end of the list.
-
-print() → Displays the output on the screen.
-
-len(list) → Returns the number of elements in a list.
-
-list[index] → Accesses an element using its index position.
-
-list[-index] → Accesses elements from the end of the list.
-
-insert(index, item) → Inserts an element at a specific position in the list.
-
-list[index] = value → Updates/replaces an element at a given index.
-
-list1 + list2 → Concatenates two lists into a new list.
-
-extend(list) → Adds all elements of one list to another list.
-
-list[start:end] → Returns a slice (portion) of the list.
-
-remove(item) → Removes the first occurrence of an element from the list.
-
-sort() → Arranges list elements in ascending order.
-
-max(list) → Returns the maximum value from a list.
-
-min(list) → Returns the minimum value from a list.
-
-sum(list) → Calculates the total of all numeric elements.
-
-avg = sum(list)/len(list) → Calculates the average of list elements.
+Conclusion
+In this experiment, the fundamentals of Python programming were successfully studied and implemented. Variable handling, data types, arithmetic operations, mathematical functions, user input, and conditional statements were executed correctly. This experiment helps in building a strong foundation for advanced Python programming concepts.
